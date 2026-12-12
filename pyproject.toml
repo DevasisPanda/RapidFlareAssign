@@ -1,0 +1,29 @@
+[project]
+name = "rapidflare-nvidia-catalog"
+version = "0.1.0"
+description = "Deterministic NVIDIA Marketplace datasheet-to-Excel catalog pipeline and TableRAG-inspired pre-sales AI agent"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pdfplumber>=0.11.0",
+    "openpyxl>=3.1.5",
+    "pydantic>=2.10.0",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "httpx>=0.28.0",
+    "python-dotenv>=1.0.0",
+    "pydantic-ai-slim[google,groq]>=2.0.0",
+    "pydantic-evals>=2.0.0",
+    "tabulate>=0.9.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "pandas>=2.2.0",
+    "PyMuPDF>=1.25.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

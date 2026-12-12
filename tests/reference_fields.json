@@ -1,0 +1,190 @@
+{
+  "Aetina_AIB_MN33_S1_datasheet.pdf": {
+    "1": {
+      "poe_ports": 2,
+      "device_temp_min_c": -25,
+      "device_temp_max_c": 80
+    },
+    "2": {
+      "cellular": "5G",
+      "perf_int8_super_tops": 117
+    }
+  },
+  "AI_Blox_Blox_MX1010_1_datasheet.pdf": {
+    "1": {
+      "usb_ports": 1,
+      "ethernet_ports": 1,
+      "device_temp_min_c": -25,
+      "device_temp_max_c": 60,
+      "onboard_storage_gb": 16
+    }
+  },
+  "Neousys_NRU_120S_datasheet.pdf": {
+    "1": {
+      "memory_gb": 32,
+      "poe_ports": 4,
+      "ethernet_ports": 4
+    },
+    "2": {
+      "lifecycle_status": "EOL",
+      "weight_g": 2700
+    }
+  },
+  "NVIDIA_IGX_Orin_700_datasheet.pdf": {
+    "1": {
+      "memory_gb": 64,
+      "cpu_cores": 12,
+      "tensor_cores": 64,
+      "cuda_cores": 2048,
+      "perf_int8_base_tops": 1705
+    }
+  },
+  "NVIDIA_IGX_T5000_datasheet.pdf": {
+    "1": {
+      "memory_gb": 128,
+      "memory_bw_base_gbps": 273,
+      "cpu_cores": 14,
+      "cuda_cores": 2560,
+      "perf_fp4_tflops": 2070
+    }
+  },
+  "NVIDIA_IGX_Thor_Developer_Kit_Mini_datasheet.pdf": {
+    "1": {
+      "sfp_qsfp_ports": 1,
+      "power_min_w": 40,
+      "power_max_w": 130,
+      "memory_gb": 128,
+      "perf_fp4_tflops": 2070
+    }
+  },
+  "NVIDIA_Jetson_AGX_Orin_32GB_datasheet.pdf": {
+    "1": {
+      "power_max_w": 40,
+      "power_super_max_w": 60,
+      "module_max_ttp_c": 80,
+      "perf_int8_base_tops": 200,
+      "perf_int8_super_tops": 241
+    }
+  },
+  "NVIDIA_Jetson_AGX_Orin_64GB_datasheet.pdf": {
+    "1": {
+      "power_max_w": 60,
+      "memory_bw_base_gbps": 204.8,
+      "cuda_cores": 2048,
+      "tensor_cores": 64,
+      "perf_int8_base_tops": 275
+    }
+  },
+  "NVIDIA_Jetson_AGX_Orin_Industrial_datasheet.pdf": {
+    "1": {
+      "power_max_w": 75,
+      "module_max_ttp_c": 85,
+      "cpu_cores": 12,
+      "perf_int8_base_tops": 248,
+      "perf_fp32_base_tflops": 4.8
+    }
+  },
+  "NVIDIA_Jetson_AGX_Thor_T5000_datasheet.pdf": {
+    "1": {
+      "module_max_ttp_c": 80,
+      "module_max_junction_c": 115,
+      "perf_int8_base_tops": 1035,
+      "perf_fp4_tflops": 2070,
+      "perf_fp32_base_tflops": 8.064
+    }
+  },
+  "NVIDIA_Jetson_AGX_Xavier_32GB_datasheet.pdf": {
+    "1": {
+      "memory_gb": 32,
+      "memory_bw_base_gbps": 136.5,
+      "cuda_cores": 512,
+      "module_max_ttp_c": 80,
+      "perf_fp32_base_tflops": 1.41
+    }
+  },
+  "NVIDIA_Jetson_Nano_datasheet.pdf": {
+    "1": {
+      "memory_gb": 4,
+      "tensor_cores": 0,
+      "cuda_cores": 128,
+      "memory_bw_base_gbps": 25.6,
+      "perf_fp32_base_tflops": 0.236
+    }
+  },
+  "NVIDIA_Jetson_Orin_Nano_8GB_datasheet.pdf": {
+    "1": {
+      "memory_bw_base_gbps": 68,
+      "memory_bw_super_gbps": 102,
+      "module_max_junction_c": 105,
+      "perf_int8_base_tops": 40,
+      "perf_int8_super_tops": 67
+    }
+  },
+  "NVIDIA_Jetson_Orin_Nano_Super_Developer_Kit_datasheet.pdf": {
+    "1": {
+      "power_max_w": 15,
+      "power_super_max_w": 25,
+      "device_temp_min_c": 0,
+      "device_temp_max_c": 35,
+      "perf_int8_super_tops": 67
+    }
+  },
+  "NVIDIA_Jetson_Orin_NX_16GB_datasheet.pdf": {
+    "1": {
+      "power_min_w": 10,
+      "power_max_w": 25,
+      "power_super_max_w": 40,
+      "module_max_junction_c": 105,
+      "perf_int8_super_tops": 157
+    }
+  },
+  "NVIDIA_Jetson_T4000_datasheet.pdf": {
+    "1": {
+      "cuda_cores": 1536,
+      "module_max_ttp_c": 75,
+      "module_max_junction_c": 115,
+      "perf_int8_base_tops": 600,
+      "perf_fp4_tflops": 1200
+    }
+  },
+  "NVIDIA_Jetson_TX2_datasheet.pdf": {
+    "1": {
+      "power_min_w": 7.5,
+      "memory_gb": 8,
+      "cuda_cores": 256,
+      "lifecycle_status": "EOL",
+      "perf_fp32_base_tflops": 0.666
+    }
+  },
+  "NVIDIA_Jetson_Xavier_NX_16GB_datasheet.pdf": {
+    "1": {
+      "power_max_w": 20,
+      "memory_gb": 16,
+      "cuda_cores": 384,
+      "module_max_junction_c": 90,
+      "perf_int8_base_tops": 21
+    }
+  },
+  "Seeed_Studio_reComputer_Industrial_J2012_datasheet.pdf": {
+    "1": {
+      "poe_ports": 1,
+      "memory_gb": 16,
+      "ethernet_ports": 2
+    },
+    "2": {
+      "lifecycle_status": "EOL",
+      "ip_rating": "IP40"
+    }
+  },
+  "Vecow_EAC_2100_datasheet.pdf": {
+    "1": {
+      "device_temp_min_c": -20,
+      "device_temp_max_c": 65,
+      "gmsl_camera_inputs": 4,
+      "poe_ports": 2
+    },
+    "2": {
+      "cellular": "5G"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+# Local environments, Python caches and builds
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+/build/
+/dist/
+
+# Keep the configuration template, never local provider settings
+.env
+.env.*
+.envrc
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor, operating system and Office temporary files
+.vscode/
+.idea/
+.codex/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.log
+*.tmp
+*.bak
+*.swp
+/tmp/
+
+# Original prospect material, uploads, archives and local recordings
+/datasheets/
+*.pdf
+*.zip
+*.7z
+*.mp4
+*.mov
+*.mkv
+*.webm
+/recordings/
+/looms/
+/docs/
+/Room 1.md
+/Room 2.md
+
+# Local databases, chat traces, feedback and evaluation scratch files
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Publish only the reviewed baseline and verification files from output/.
+# Keep this list in sync with scripts/package_review.py.
+/output/*
+!/output/catalog.json
+!/output/catalog.sqlite
+!/output/nvidia_marketplace_catalog.xlsx
+!/output/verification_report.json
+!/output/eval_scorecard.json
